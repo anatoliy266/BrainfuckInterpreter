@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BrainfuckInterpreter.Tests/BrainfuckInterpreter.Tests.csproj" />
+  <Project Path="BrainfuckInterpreter/BrainfuckInterpreter.csproj" />
+</Solution>
